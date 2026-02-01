@@ -1,0 +1,23 @@
+{
+  "name": "dzaleka-online-services-marketplace",
+  "displayName": "Dzaleka Online Services Marketplace",
+  "version": "1.0.0",
+  "description": "Marketplace for Dzaleka Online Services API skills.",
+  "publisher": "Dzaleka Digital Heritage Team",
+  "owner": {
+    "name": "Bakari Mustafa",
+    "email": "bakari@mail.dzaleka.com"
+  },
+  "license": "MIT",
+  "plugins": [
+    {
+      "name": "dzaleka-online-services-api",
+      "description": "Interact with the Dzaleka Online Services API to fetch community data.",
+      "source": "./",
+      "strict": false,
+      "skills": [
+        "./dzaleka-online-services-api"
+      ]
+    }
+  ]
+}
